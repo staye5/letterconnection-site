@@ -1,0 +1,10 @@
+.lc-counter{margin-top:1.4rem;max-width:47rem;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--paper);box-shadow:0 7px 24px -20px var(--navy-ink)}
+.lc-counter dl>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:1rem;padding:1rem 1.25rem}
+.lc-counter dl>div+div,.lc-counter>p{border-top:1px solid var(--line)}
+.lc-counter dt{font-size:1.02rem;font-weight:600;line-height:1.35;color:var(--navy-ink)}
+.lc-counter dd:first-of-type{font-family:var(--serif);color:var(--navy-ink);font-size:1.85rem;font-weight:500;line-height:1.15;letter-spacing:-.02em}
+.lc-counter dd+dd{grid-column:1/-1;font-size:.91rem;margin-top:.2rem;color:var(--muted)}
+.lc-counter>p{font-size:.92rem;background:#f7faff;padding:.85rem 1.25rem;color:var(--ink)}
+.lc-counter a,.lc-errand a{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.lc-errand{max-width:47rem;margin-top:1.15rem;font-size:.97rem;line-height:1.6}
+@media(max-width:520px){.lc-counter dl>div{padding:.85rem 1rem;column-gap:.65rem}.lc-counter dt{font-size:.95rem}.lc-counter dd:first-of-type{font-size:1.6rem}.lc-counter>p{padding:.8rem 1rem}.lc-counter dd+dd{margin-top:.45rem}.page-head .lead{overflow-wrap:anywhere}}
